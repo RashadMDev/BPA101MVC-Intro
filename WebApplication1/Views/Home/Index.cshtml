@@ -1,0 +1,21 @@
+﻿@using WebApplication1.Models
+@model List<Product>
+@{
+    Layout = "_Layout";
+}
+
+<div class="container">
+    <div class="row gap-5">
+        @foreach (Product item in Model)
+        {
+            <div class="card" style="width: 17rem">
+                <img src="@item.ImageUrl" class="card-img-top" alt="@item.Name">
+                <div class="card-body">
+                    <h5 class="card-title">@item.Name</h5>
+                    <p class="card-text">@item.Price</p>
+                </div>
+            </div>
+        }
+    </div>
+    
+</div>
